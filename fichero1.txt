@@ -1,3 +1,4 @@
-Primera línea
-Añado más contenido a mi fichero
-Seguimos avanzando con la práctica con git
+Primera lï¿½nea
+Aï¿½ado mï¿½s contenido a mi fichero
+Seguimos avanzando con la prï¿½ctica con git
+Cuarta linea (Modificado desde IntelliJ)
