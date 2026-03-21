@@ -1,4 +1,2 @@
-Primera l�nea
-A�ado m�s contenido a mi fichero
-Seguimos avanzando con la pr�ctica con git
-Cuarta linea (Modificado desde IntelliJ)
+Esto es una nueva funcionalidad que estoy creando en una rama nueva y las otras lineas no tienen sentido ahora,
+MMM
